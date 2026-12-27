@@ -1,0 +1,8 @@
+Total Inspections = COUNT ( fact_inspections[failed_a] )
+Inspections Scoring 14+ = SUM ( fact_inspections[failed_a] )
+Share scoring 14+ % = DIVIDE ( [Inspections Scoring 14+], [Total Inspections] )
+Overall Rate % = CALCULATE ( [Share scoring 14+ %], ALL ( fact_inspections ) )
+Gap vs Overall = [Share scoring 14+ %] - CALCULATE ( [Share scoring 14+ %], ALLSELECTED () )
+Restaurants = DISTINCTCOUNT ( fact_inspections[camis] )
+Average Score = AVERAGE ( fact_inspections[score] )
+Citations = COUNTROWS ( fact_violations )

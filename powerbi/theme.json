@@ -1,0 +1,13 @@
+{
+  "name": "Restaurant Inspection Analysis",
+  "dataColors": [
+    "#8a5a44",
+    "#c23b22",
+    "#3d2c2e",
+    "#e3a43b",
+    "#8d99ae"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#3d2c2e",
+  "tableAccent": "#3d2c2e"
+}
